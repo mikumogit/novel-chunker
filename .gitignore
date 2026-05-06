@@ -1,0 +1,43 @@
+# --- Python 関連 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheel/
+pip-wheel-metadata/
+pip-debug.log
+venv/
+.venv/
+env/
+.env/
+
+# --- プロジェクト固有の出力 (チャンク生成結果) ---
+# 実行時に生成される JSON ファイルなどが含まれるディレクトリを除外します
+chunks/
+
+# --- OS 関連 (Mac / Windows) ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- エディタ・IDE 関連 ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- テキストデータ (入力用ファイル) ---
+# もし、テスト用の小説テキストなどを大量に含めている場合は、それらも除外対象にすることを検討してください
+# *.txt
